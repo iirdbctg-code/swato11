@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ferramentas em Oferta</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">
+        <span class="icon">🔧</span>
+        <span class="text">Ferramentas em Oferta</span>
+      </div>
+      <div class="search">
+        <input type="text" placeholder="Buscar ferramentas em promoção..." />
+        <button aria-label="buscar"><span class="search-icon">🔍</span></button>
+      </div>
+      <nav>
+        <a href="#">Ferramentas Manuais</a>
+        <a href="#">Ferramentas Elétricas</a>
+        <a href="#">Organização</a>
+        <a href="#">Ver Todos</a>
+        <button class="login">Login/Cadastro</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h1>Grandes Quedas de Preço em Ferramentas</h1>
+      <p>As melhores ofertas de ferramentas para sua oficina e projetos!</p>
+      <div class="filters">
+        <button class="active">Mais Recentes</button>
+        <button>Diárias</button>
+        <button>Por % de Desconto</button>
+        <button>Ferramentas Manuais</button>
+        <button>Ferramentas Elétricas</button>
+        <button>Acessórios</button>
+        <button>Marcas Populares</button>
+      </div>
+    </section>
+
+    <section class="product-grid">
+      <!-- Product cards -->
+      <div class="product-card">
+        <span class="badge">MELHOR OFERTA</span>
+        <img src="https://via.placeholder.com/300x200?text=Furadeira+Bosch" alt="Furadeira de Impacto Bosch GSB 550 RE" />
+        <h3>Furadeira de Impacto Bosch GSB 550 RE</h3>
+        <p class="old-price">R$299,90</p>
+        <p class="current-price">R$199,90</p>
+        <p class="savings">Economize 33% (R$100,00)</p>
+        <a href="#" class="amazon-btn">Ver na Amazon</a>
+      </div>
+
+      <div class="product-card">
+        <span class="badge">DESCONTO 20%</span>
+        <img src="https://via.placeholder.com/300x200?text=Chaves+Gedore" alt="Jogo de Chaves Combinadas Gedore Red" />
+        <h3>Jogo de Chaves Combinadas Gedore Red</h3>
+        <p class="old-price">R$250,00</p>
+        <p class="current-price">R$199,90</p>
+        <p class="savings">Economize 20% (R$50,10)</p>
+        <a href="#" class="amazon-btn">Ver na Amazon</a>
+      </div>
+
+      <div class="product-card">
+        <span class="badge">DESCONTO 15%</span>
+        <img src="https://via.placeholder.com/300x200?text=Serra+Makita" alt="Serra Circular Elétrica Makita M5801B" />
+        <h3>Serra Circular Elétrica Makita M5801B</h3>
+        <p class="old-price">R$600,00</p>
+        <p class="current-price">R$510,00</p>
+        <p class="savings">Economize 15% (R$90,00)</p>
+        <a href="#" class="amazon-btn">Ver na Amazon</a>
+      </div>
+
+      <div class="product-card">
+        <span class="badge">DESCONTO 25%</span>
+        <img src="https://via.placeholder.com/300x200?text=Kit+Tramontina" alt="Kit de Ferramentas Manuais Tramontina Master" />
+        <h3>Kit de Ferramentas Manuais Tramontina Master</h3>
+        <p class="old-price">R$400,00</p>
+        <p class="current-price">R$300,00</p>
+        <p class="savings">Economize 25% (R$100,00)</p>
+        <a href="#" class="amazon-btn">Ver na Amazon</a>
+      </div>
+
+      <div class="product-card">
+        <span class="badge">DESCONTO 30%</span>
+        <img src="https://via.placeholder.com/300x200?text=Parafusadeira+DeWalt" alt="Parafusadeira/Furadeira a Bateria DeWalt DCD777D2" />
+        <h3>Parafusadeira/Furadeira a Bateria DeWalt DCD777D2</h3>
+        <p class="old-price">R$1.000,00</p>
+        <p class="current-price">R$700,00</p>
+        <p class="savings">Economize 30% (R$300,00)</p>
+        <a href="#" class="amazon-btn">Ver na Amazon</a>
+      </div>
+
+      <div class="product-card">
+        <span class="badge">MELHOR OFERTA</span>
+        <img src="https://via.placeholder.com/300x200?text=Caixa+Sanremo" alt="Caixa de Ferramentas Sanremo com Bandeja" />
+        <h3>Caixa de Ferramentas Sanremo com Bandeja</h3>
+        <p class="old-price">R$120,00</p>
+        <p class="current-price">R$89,90</p>
+        <p class="savings">Economize 25% (R$30,10)</p>
+        <a href="#" class="amazon-btn">Ver na Amazon</a>
+      </div>
+
+      <div class="product-card">
+        <span class="badge">DESCONTO 18%</span>
+        <img src="https://via.placeholder.com/300x200?text=Multiferramenta+Black+Decker" alt="Multiferramenta Oscilante Black+Decker MT300KA" />
+        <h3>Multiferramenta Oscilante Black+Decker MT300KA</h3>
+        <p class="old-price">R$450,00</p>
+        <p class="current-price">R$369,00</p>
+        <p class="savings">Economize 18% (R$81,00)</p>
+        <a href="#" class="amazon-btn">Ver na Amazon</a>
+      </div>
+
+      <div class="product-card">
+        <span class="badge">DESCONTO 22%</span>
+        <img src="https://via.placeholder.com/300x200?text=Nivel+Laser+Bosch" alt="Nível a Laser Bosch GLL 2-12 G" />
+        <h3>Nível a Laser Bosch GLL 2-12 G</h3>
+        <p class="old-price">R$900,00</p>
+        <p class="current-price">R$699,90</p>
+        <p class="savings">Economize 22% (R$200,10)</p>
+        <a href="#" class="amazon-btn">Ver na Amazon</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="info">
+        <p>Brasil | Português</p>
+        <p>&copy; 2024 Ferramentas em Oferta</p>
+      </div>
+      <div class="links">
+        <a href="#">Sobre Nós</a>
+        <a href="#">Contato</a>
+        <a href="#">Política de Privacidade</a>
+        <a href="#">Termos de Uso</a>
+      </div>
+      <div class="disclaimer">
+        <p>Os preços e disponibilidade estão sujeitos a alterações. Recebemos comissão por compras realizadas através dos links para a Amazon.</p>
+      </div>
+      <div class="social">
+        <a href="#" aria-label="Twitter">🐦</a>
+        <a href="#" aria-label="Instagram">📷</a>
+        <a href="#" aria-label="Facebook">📘</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
